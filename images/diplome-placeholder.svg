@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#f8fafc"/>
+  <rect x="30" y="30" width="580" height="360" fill="none" stroke="#163a5f" stroke-width="6"/>
+  <rect x="50" y="50" width="540" height="320" fill="none" stroke="#d4a017" stroke-width="2"/>
+  <circle cx="320" cy="145" r="45" fill="#e8f1fb" stroke="#163a5f" stroke-width="3"/>
+  <path d="M320 120 L328 140 L350 140 L332 153 L339 173 L320 160 L301 173 L308 153 L290 140 L312 140 Z" fill="#d4a017"/>
+  <text x="320" y="240" font-family="Arial, sans-serif" font-size="34" fill="#163a5f" text-anchor="middle">Diplôme</text>
+  <text x="320" y="285" font-family="Arial, sans-serif" font-size="22" fill="#4b5563" text-anchor="middle">Image de remplacement</text>
+  <text x="320" y="330" font-family="Arial, sans-serif" font-size="24" fill="#9a3412" text-anchor="middle">À COMPLÉTER</text>
+</svg>

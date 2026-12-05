@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Mohamed Ben Salah</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="entete-site">
+    <div class="conteneur entete-contenu">
+      <div class="identite">
+        <h1>Mohamed Ben Salah</h1>
+        <p>Élève ingénieur en génie logiciel - IIT Sfax</p>
+      </div>
+      <nav class="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="experiences.html">Expériences</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="matieres.html">Matières</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html" class="actif">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <section class="banniere">
+      <h2>Contactez-moi</h2>
+      <p>Utilisez ce formulaire pour m'envoyer un message par email. Le formulaire est vérifié en JavaScript avant l'ouverture de votre logiciel de messagerie.</p>
+    </section>
+
+    <div class="grille-2">
+      <section class="section-blanche">
+        <h2>Formulaire de contact</h2>
+
+        <p id="erreur-contact" class="message-erreur"></p>
+        <p id="succes-contact" class="message-succes"></p>
+
+        <form id="form-contact" class="formulaire" onsubmit="return validerContact();">
+          <label for="nom">Nom et prénom :</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom complet">
+
+          <label for="email">Adresse email :</label>
+          <input type="text" id="email" name="email" placeholder="exemple@email.com">
+
+          <label for="sujet">Sujet :</label>
+          <input type="text" id="sujet" name="sujet" placeholder="Sujet du message">
+
+          <label for="message">Message :</label>
+          <textarea id="message" name="message" placeholder="Écrivez votre message ici..."></textarea>
+
+          <button type="submit" class="bouton">Envoyer</button>
+          <button type="reset" class="bouton bouton-secondaire" onclick="effacerMessages()">Effacer</button>
+        </form>
+      </section>
+
+      <aside class="encadre-aside">
+        <h3>Mes coordonnées</h3>
+        <p><strong>Email :</strong><br>
+          <a href="mailto:mohamedbensalah971@gmail.com">mohamedbensalah971@gmail.com</a>
+        </p>
+        <p><strong>Ville :</strong><br>Sfax, Tunisie</p>
+        <p><strong>LinkedIn :</strong><br>
+          <a href="https://www.linkedin.com/in/mohamed-ben-salah" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohamed-ben-salah</a>
+        </p>
+        <p class="note-a-completer">Remarque : le numéro de téléphone n'est pas affiché sur ce site.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pied-site">
+    <div class="conteneur pied-contenu">
+      <div>
+        <h3>Mohamed Ben Salah</h3>
+        <p>Élève ingénieur en génie logiciel</p>
+        <p>IIT Sfax - Tunisie</p>
+      </div>
+      <div>
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="mailto:mohamedbensalah971@gmail.com">mohamedbensalah971@gmail.com</a></p>
+        <p><a href="https://www.linkedin.com/in/mohamed-ben-salah" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="conteneur pied-bas">
+      <p>&copy; 2026 Mohamed Ben Salah - Site personnel</p>
+    </div>
+  </footer>
+
+  <script src="../js/contact.js"></script>
+</body>
+</html>
