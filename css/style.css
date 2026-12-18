@@ -192,25 +192,6 @@ main {
   margin-bottom: 16px;
 }
 
-.a-completer {
-  color: #9a3412;
-  background-color: #fff7ed;
-  border: 1px dashed #fdba74;
-  padding: 8px 10px;
-  border-radius: 4px;
-  font-weight: bold;
-  display: inline-block;
-}
-
-.note-a-completer {
-  margin-top: 10px;
-  padding: 12px;
-  background-color: #fff7ed;
-  border: 1px dashed #fdba74;
-  border-radius: 4px;
-  color: #7c2d12;
-}
-
 /* Aside */
 .encadre-aside {
   background-color: #f8fbff;

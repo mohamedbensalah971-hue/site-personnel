@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
-  <rect width="640" height="420" fill="#f3faf5"/>
-  <circle cx="320" cy="180" r="90" fill="#d9f0df" stroke="#2f855a" stroke-width="4"/>
-  <path d="M320 135 L335 170 L375 170 L343 192 L355 228 L320 205 L285 228 L297 192 L265 170 L305 170 Z" fill="#2f855a"/>
-  <text x="320" y="320" font-family="Arial, sans-serif" font-size="30" fill="#1f2937" text-anchor="middle">Passion / Sport</text>
-  <text x="320" y="360" font-family="Arial, sans-serif" font-size="24" fill="#9a3412" text-anchor="middle">À COMPLÉTER</text>
-</svg>
