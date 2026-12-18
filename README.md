@@ -88,8 +88,8 @@ Aucun serveur ni installation n'est nécessaire.
 ## Contenu à compléter
 Voir le fichier `A_COMPLETER.md` pour la liste détaillée des éléments à compléter (photos, passions, sports, témoignage, matières, lien GitHub, etc.).
 
-## Hébergement GitHub Pages (à faire)
-1. Créer un dépôt GitHub public (après validation).
-2. Pousser le contenu du dossier.
-3. Dans GitHub : Settings > Pages > Deploy from branch > `main` / `/ (root)`.
-4. Le site sera accessible à l'adresse : `https://<nom-utilisateur>.github.io/<nom-depot>/`.
+## Hébergement GitHub Pages (déployé)
+- **Dépôt :** https://github.com/mohamedbensalah971-hue/site-personnel
+- **Site :** https://mohamedbensalah971-hue.github.io/site-personnel/
+- **Configuration :** Settings > Pages > Deploy from a branch > `main` / `/ (root)` (build type : legacy).
+- **Vérification (18/12/2026) :** build `built` (commit `b02c6a8`) ; les 10 pages et tous les assets (CSS, JS, images) répondent en HTTP 200.

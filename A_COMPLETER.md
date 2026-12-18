@@ -48,8 +48,9 @@ Ce fichier liste les éléments qui doivent être complétés par Mohamed Ben Sa
 ## 9. Rapport et hébergement
 - [ ] Ajouter les captures d'écran dans le rapport (page d'accueil + autres pages).
 - [ ] Générer le rapport final PDF/DOCX (maximum 5 pages) avec l'arborescence et les captures.
-- [ ] Créer le dépôt GitHub public et activer GitHub Pages (demander validation avant de pousser).
-- [ ] Ajouter le lien du dépôt GitHub et le lien du site dans le README/rapport.
+- [x] Dépôt GitHub existant utilisé et GitHub Pages activé (`main` / racine).
+- [x] Liens ajoutés dans le README : dépôt `https://github.com/mohamedbensalah971-hue/site-personnel` et site `https://mohamedbensalah971-hue.github.io/site-personnel/`.
+- [ ] Vérifier que les liens ci-dessus vous conviennent (ils sont actifs et testés).
 
 ## 10. Vérifications finales avant rendu
 - [ ] Relire tout le contenu (fautes, dates, noms).
