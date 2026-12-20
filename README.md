@@ -6,7 +6,7 @@ Mini-projet **Programmation Web I** (1ère année Génie Informatique, IIT Sfax)
 - **Nom :** Mohamed Ben Salah
 - **Formation :** Élève ingénieur en génie logiciel (1ère année) - IIT Sfax
 - **Email :** mohamedbensalah971@gmail.com
-- **LinkedIn :** https://www.linkedin.com/in/mohamed-ben-salah
+- **LinkedIn :** https://www.linkedin.com/in/mohamed-ben-salah-
 
 ## Objectif
 Présenter mon profil, mon parcours académique, mes compétences, mes expériences, mes projets et mes activités à travers un site web statique.
@@ -31,9 +31,12 @@ site-personnel/
 │   ├── contact.js             # Validation du formulaire de contact (mailto)
 │   └── quiz.js                # Correction du quiz (note + réponses)
 ├── images/
+│   ├── 700-424467-Licence-en-Informatique-de-Gestion.jpg
+│   ├── Tunisian_Baccalauréat_Diploma.png
 │   ├── diplome-placeholder.svg
 │   ├── evenement-placeholder.svg
-│   └── profil-placeholder.svg
+│   ├── profil-placeholder.svg
+│   └── profile.jpeg
 └── pages/
     ├── competences.html       # Compétences informatiques
     ├── contact.html           # Formulaire de contact
