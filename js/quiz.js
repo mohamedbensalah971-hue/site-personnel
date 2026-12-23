@@ -65,7 +65,7 @@ function corrigerQuiz() {
 
     // On ajoute la correction dans la liste
     elementLi = document.createElement("li");
-    elementLi.innerHTML = texteCorrection;
+    elementLi.textContent = texteCorrection;
 
     // Couleur selon correct ou incorrect
     if (choixUtilisateur === bonnesReponses[i]) {
